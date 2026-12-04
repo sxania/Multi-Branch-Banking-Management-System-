@@ -1,0 +1,25 @@
+# Build output
+.vs/
+x64/
+Debug/
+Release/
+main.cpp/
+BankingSystem/
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.tlog
+*.lastbuildstate
+*.ipch
+*.obj.enc
+
+# Visual Studio user files
+*.vcxproj.user
+*.suo
+*.wsuo
+
+# Runtime generated data
+*.dat
+*.csv
